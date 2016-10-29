@@ -1,5 +1,3 @@
-# Contents
-
 [[Pseudonymization]]
 
 [[Psytools]]
