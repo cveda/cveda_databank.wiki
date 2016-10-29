@@ -23,3 +23,7 @@ EOF
 ```
 
 ## Anonymize and pseudonymize questionnaires
+
+The goal is to further de-identify questionnaires by:
+ 1. substituting subject age in days for questionnaire dates,
+ 2. removing columns with useless and possibly sensitive information.
