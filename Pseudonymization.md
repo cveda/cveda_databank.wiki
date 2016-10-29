@@ -9,7 +9,7 @@ The intermediate and final files listed in this section are stored under `/cveda
 ## 10-digit code generation
 
 We first used Python script [`cveda_databank/psc/generate_psc1.py`](https://github.com/cveda/cveda_databank/blob/master/psc/generate_psc1.py) to generate 10-digit codes such as:
-* the first 3 digits are 0,
+* the first 3 digits are 0, followed by a non-zero digit,
 * the [Damerau–Levenshtein distance](https://en.wikipedia.org/wiki/Damerau%E2%80%93Levenshtein_distance) between codes is at least 3.
 
 ```shell
@@ -47,7 +47,7 @@ sed -n -e '9501,10000{s/^/18/p}' psc1-10-digit-3-zero.txt > PSC1_MUMBAI_2016-07-
 ## 10-digit code generation
 
 We used Python script [`cveda_databank/psc/generate_psc2.py`](https://github.com/cveda/cveda_databank/blob/master/psc/generate_psc2.py) to generate 10-digit codes such as:
-* the first 3 digits are 0,
+* the first 2 digits are 0, followed by a non-zero digit,
 * the [Damerau–Levenshtein distance](https://en.wikipedia.org/wiki/Damerau%E2%80%93Levenshtein_distance) between codes is at least 3,
 * the PSC2 codes of the Imagen project (file `psc2-imagen.txt` below) are taken into account as existing codes and not re-used in c-VEDA.
 
