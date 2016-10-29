@@ -1,4 +1,4 @@
-In the Imagen and c-VEDA projects, we use first-level pseudonymization _PSC1_ codes, to be used by acquisition centers to pseudonymize datasets before sending them to the databank, and _PSC2_ codes, to further pseudonymize datasets before dissemination to research scientists.
+In the Imagen and c-VEDA projects, we use first-level pseudonymization _PSC1_ codes, to be used by acquisition centers to pseudonymize datasets before sending them to the databank, and _PSC2_ codes, to further pseudonymize datasets before sending them to research scientists.
 
 This section describes the generation of _PSC1_ and _PSC2_ codes for the c-VEDA project.
 
