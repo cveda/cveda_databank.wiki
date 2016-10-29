@@ -5,7 +5,6 @@ Application software has been deployed on the c-VEDA server under **`/cveda/data
 cd /cveda/databank/framework
 git clone https://github.com/cveda/cveda_databank.git
 ```
-# Contents
 
 Databank operations, based on the above application software, are described in specific pages:
 * [[Pseudonymization]]: generate _PSC1_ and _PSC2_ codes,
