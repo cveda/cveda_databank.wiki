@@ -1,6 +1,6 @@
-# Download and process Psytools data
+We use the Delosis infrastructure to handle Psytools questionnaires.
 
-We use the Delosis infrastructure to handle Psytools questionnaires. Here we describe how questionnaires are downloaded from the Delosis server as CSV files.
+Here we merely describe how questionnaires are downloaded from the Delosis server as CSV files, then anonymized and further pseudonymized.
 
 ## Download questionnaires
 
