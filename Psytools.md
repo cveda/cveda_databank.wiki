@@ -1,0 +1,26 @@
+# Download and process Psytools data from Delosis servers
+
+We use the Delosis infrastructure to handle Psytools questionnaires. Here we describe how questionnaires are downloaded from the Delosis server as CSV files.
+
+## Download questionnaires
+
+Store identifiers for the Delosis server in the [**`.netrc`**](https://www.gnu.org/software/inetutils/manual/html_node/The-_002enetrc-file.html) file of the service account on the c-VEDA server:
+```
+~databank/.netrc
+```
+Install Ubuntu package ***moreutils*** which provides ***`ts`*** and create a specific directory for log files:
+```shell
+sudo apt-get install moreutils
+sudo mkdir -p /var/log/databank/psytools
+sudo chown -R databank:databank /var/log/databank
+```
+
+Finally set a crontab on the c-VEDA server to schedule daily downloads from the Delosis server, at 6 AM IST, using Python script [`cveda_databank/psytools/download.py`](https://github.com/cveda/cveda_databank/blob/master/psytools/download.py), and `ts` to add nice timestamps to logs:
+```shell
+sudo crontab -u databank - <<EOF
+0 6 * * * /cveda/databank/framework/cveda_databank/psytools/download.py 2>&1 | ts '\%Y-\%m-\%d \%H:\%M:\%S \%Z LOG:' >> /var/log/databank/psytools/download.log
+EOF
+```
+
+
+
