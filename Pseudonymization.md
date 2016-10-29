@@ -2,7 +2,7 @@ In the Imagen and c-VEDA projects, we use first-level pseudonymization _PSC1_ co
 
 This section describes the generation of _PSC1_ and _PSC2_ codes for the c-VEDA project.
 
-The intermediate and final files listed in this section are stored under `/cveda/databank/framework/psc`.
+The intermediate and final files listed in this section are stored under **`/cveda/databank/framework/psc`**.
 
 # PSC1 code generation
 
