@@ -1,4 +1,4 @@
-# Download and process Psytools data from Delosis servers
+# Download and process Psytools data
 
 We use the Delosis infrastructure to handle Psytools questionnaires. Here we describe how questionnaires are downloaded from the Delosis server as CSV files.
 
@@ -22,5 +22,4 @@ sudo crontab -u databank - <<EOF
 EOF
 ```
 
-
-
+## Anonymize and pseudonymize questionnaires
