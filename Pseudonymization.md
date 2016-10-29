@@ -62,7 +62,7 @@ cat psc2-10-digit-2-zero.tmp | egrep -v '(1111|2222|3333|4444|5555|6666|7777|888
 rm psc2-10-digit-2-zero.tmp
 ```
 
-## PSC1-PSC2 conversion table
+## PSC1–PSC2 conversion table
 
 Since we have 10,000 PSC1 codes, use the first 10,000 of the above 10-digit PSC2 codes, prepend '00' to obtain 12-digit codes, and shuffle them so that we cannot easily infer the conversion table:
 ```shell
