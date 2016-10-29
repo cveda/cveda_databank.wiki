@@ -7,6 +7,6 @@ git clone https://github.com/cveda/cveda_databank.git
 ```
 # Contents
 
-Databank operations, based on the above infrastructure code, are described in specific pages:
+Databank operations, based on the above application software, are described in specific pages:
 * [[Pseudonymization]]: generate _PSC1_ and _PSC2_ codes,
 * [[Psytools]]: retrieve Psytools questionnaires from Delosis servers.
