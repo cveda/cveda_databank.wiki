@@ -1,4 +1,4 @@
-Start by installing our infrastructure code on the c-VEDA server, typically under **`/cveda/databank/framework`**:
+Install infrastructure code on the c-VEDA server, typically under **`/cveda/databank/framework/cveda_databank`**:
 ```shell
 cd /cveda/databank/framework
 git clone https://github.com/cveda/cveda_databank.git
