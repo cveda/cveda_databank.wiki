@@ -8,4 +8,4 @@ git clone https://github.com/cveda/cveda_databank.git
 
 Databank operations, based on the above application software, are described in specific pages:
 * [[Pseudonymization]]: generate _PSC1_ and _PSC2_ codes,
-* [[Psytools]]: retrieve Psytools questionnaires from Delosis servers.
+* [[Psytools]]: retrieve and anonymize Psytools questionnaires from Delosis servers.
