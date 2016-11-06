@@ -5,16 +5,16 @@ Recruitment and acquisition centres
 
 The databank team will collect, curate, and publish data from the following recruitment and acquisition centres:
 
-| ID | CENTRE                                                               | Location                                                                         | MRI |
-|---:|----------------------------------------------------------------------|----------------------------------------------------------------------------------|-----|
-| 11 | [CHANDIGARH](http://pgimer.edu.in/)                                  | [Chandigarh](https://www.google.co.in/maps/place/Chandigarh), Punjab             |  ✓  |
-| 12 | [MANIPUR](http://www.rims.edu.in/)                                   | [Imphal](https://www.google.co.in/maps/place/Imphal), Manipur                    |     |
-| 13 | [KOLKATA](http://icmr.nic.in/)                                       | [Kolkata](https://www.google.co.in/maps/place/Kolkata), West Bengal              |  ✓  |
-| 14 | [RISHIVALLEY](http://www.rishivalley.org/rural_health/overview.html) | [Rishy Valley](https://www.google.co.in/maps/place/Rishi+Valley), Andhra Pradesh |     |
-| 15 | [MYSURU](http://csihmh.com/)                                         | [Mysuru](https://www.google.co.in/maps/place/Mysore), Karnataka                  |  ✓  |
-| 16 | [NIMHANS](http://www.nimhans.ac.in/)                                 | [Bengaluru](https://www.google.co.in/maps/place/Bengaluru), Karnataka            |  ✓  |
-| 17 | [SJRI](http://www.sjri.res.in/)                                      | [Bengaluru](https://www.google.co.in/maps/place/Bengaluru), Karnataka            |     |
-| 18 | [MUMBAI](https://www.facebook.com/NGOCSSC/)                          | [Mumbai](https://www.google.co.in/maps/place/Mumbai), Maharashtra                |     |
+| ID | CENTRE      | Affiliation                                                                               | Location                                                                         | MRI |
+|---:|-------------|-------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|-----|
+| 11 | CHANDIGARH  | [Postgraduate Institute of Medical Education & Research](http://pgimer.edu.in/)           | [Chandigarh](https://www.google.co.in/maps/place/Chandigarh), Punjab             |  ✓  |
+| 12 | MANIPUR     | [Regional Institute of Medical Sciences](http://www.rims.edu.in/)                         | [Imphal](https://www.google.co.in/maps/place/Imphal), Manipur                    |     |
+| 13 | KOLKATA     | [Indian Council of Medical Research](http://icmr.nic.in/)                                 | [Kolkata](https://www.google.co.in/maps/place/Kolkata), West Bengal              |  ✓  |
+| 14 | RISHIVALLEY | [Rishi Valley Rural Health Centre](http://www.rishivalley.org/rural_health/overview.html) | [Rishy Valley](https://www.google.co.in/maps/place/Rishi+Valley), Andhra Pradesh |     |
+| 15 | MYSURU      | [Holdworth Memorial Hospital](http://csihmh.com/)                                         | [Mysuru](https://www.google.co.in/maps/place/Mysuru), Karnataka                  |  ✓  |
+| 16 | NIMHANS     | [NIMHANS](http://www.nimhans.ac.in/)                                                      | [Bengaluru](https://www.google.co.in/maps/place/Bengaluru), Karnataka            |  ✓  |
+| 17 | SJRI        | [St. John's Research Institute](http://www.sjri.res.in/)                                  | [Bengaluru](https://www.google.co.in/maps/place/Bengaluru), Karnataka            |     |
+| 18 | MUMBAI      | [Centre for the Study of Social Change](https://www.facebook.com/NGOCSSC/)                | [Mumbai](https://www.google.co.in/maps/place/Mumbai), Maharashtra                |     |
 
 Databank operations
 ===================
