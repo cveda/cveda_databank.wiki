@@ -20,16 +20,16 @@ generate_psc1.py > psc1-10-digit-3-zero.txt
 
 We assigned batches of the above 10-digit codes to c-VEDA centres by prepending a 2-digit code specific to each centre, as described in the following table, resulting in 12-digit PSC1 codes.
 
-| ID | CENTRE                                                               |# PSC1|MRI|
-|---:|----------------------------------------------------------------------|-----:|---|
-| 11 | [CHANDIGARH](http://pgimer.edu.in/)                                  | 1000 | ✓ |
-| 12 | [MANIPUR](http://www.rims.edu.in/)                                   |  750 |   |
-| 13 | [KOLKATA](http://icmr.nic.in/)                                       | 1600 | ✓ |
-| 14 | [RISHIVALLEY](http://www.rishivalley.org/rural_health/overview.html) | 1200 |   |
-| 15 | [MYSURU](http://csihmh.com/)                                         | 1500 | ✓ |
-| 16 | [NIMHANS](http://www.nimhans.ac.in/)                                 | 1500 | ✓ |
-| 17 | [SJRI](http://www.sjri.res.in/)                                      | 1950 |   |
-| 18 | [MUMBAI](https://www.facebook.com/NGOCSSC/)                          |  500 |   |
+| ID | CENTRE      |# PSC1|
+|---:|-------------|-----:|
+| 11 | CHANDIGARH  | 1000 |
+| 12 | MANIPUR     |  750 |
+| 13 | KOLKATA     | 1600 |
+| 14 | RISHIVALLEY | 1200 |
+| 15 | MYSURU      | 1500 |
+| 16 | NIMHANS     | 1500 |
+| 17 | SJRI        | 1950 |
+| 18 | MUMBAI      |  500 |
 
 We used Unix shell commands for that:
 ```shell
