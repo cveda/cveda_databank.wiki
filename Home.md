@@ -16,8 +16,8 @@ The databank team will collect, curate, and publish data from the following recr
 | 17 | [SJRI](http://www.sjri.res.in/)                                      | [Bengaluru](https://www.google.co.in/maps/place/Bengaluru), Karnataka            |     |
 | 18 | [MUMBAI](https://www.facebook.com/NGOCSSC/)                          | [Mumbai](https://www.google.co.in/maps/place/Mumbai), Maharashtra                |     |
 
-Recruitment and acquisition centres
-===================================
+Databank operations
+===================
 
 System software has been installed on the c-VEDA server as described in file **`/cveda/databank/framework/INSTALL.txt`**.
 
