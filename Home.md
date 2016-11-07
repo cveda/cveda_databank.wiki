@@ -1,6 +1,6 @@
 We shall describe in this wiki software usage for databank operations of the c-VEDA project.
 
-# Recruitment and acquisition centres
+## Recruitment and acquisition centres
 
 The databank team will collect, curate, and publish data from the following recruitment and acquisition centres:
 
@@ -15,7 +15,7 @@ The databank team will collect, curate, and publish data from the following recr
 | 17 | SJRI        | [St. John's Research Institute](http://www.sjri.res.in/)                                  | [Bengaluru](https://www.google.co.in/maps/place/Bengaluru), Karnataka            |     |
 | 18 | MUMBAI      | [Centre for the Study of Social Change](https://www.facebook.com/NGOCSSC/)                | [Mumbai](https://www.google.co.in/maps/place/Mumbai), Maharashtra                |     |
 
-# Databank operations
+## Databank operations
 
 System software has been installed on the c-VEDA server as described in file **`/cveda/databank/framework/INSTALL.txt`**.
 
