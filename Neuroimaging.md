@@ -6,7 +6,7 @@ Acquisition centres will run the following MRI sequences during a single neuroim
 
 |   | Sequence                                      | Folder name |
 |---|:----------------------------------------------|:------------|
-| 1 | Scout image                                   | **SCOUT**   |
+| 1 | Scout image                                   | ✗           |
 | 2 | Site specific calibration scans, if necessary | ✗           |
 | 3 | 3D T1 weighted volume                         | **T1w**     |
 | 4 | Resting state fMRI                            | **rest**    |
