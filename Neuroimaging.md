@@ -3,7 +3,7 @@ Acquisition centres send a single imaging dataset per subject. A dataset shall b
 MRI sequences
 =============
 
-This is the list of MRI sequences used during neuroimaging sessions (as of c-VEDA baseline):
+The following MRI sequences are to be acquired during neuroimaging sessions (as of c-VEDA baseline):
 
 |   | Sequence                                      | Folder name |
 |---|:----------------------------------------------|:------------|
