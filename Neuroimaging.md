@@ -1,5 +1,5 @@
-MRI sequences - c-VEDA baseline
-===============================
+MRI sequences
+=============
 
 Acquisition centres send datasets as ZIP files containing the following folders, one sequence per folder:
 
