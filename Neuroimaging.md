@@ -1,7 +1,7 @@
 MRI sequences
 =============
 
-Acquisition centres send datasets as ZIP files containing the following folders, one sequence per folder:
+Acquisition centres send datasets as ZIP files containing the following folders, each folder contains a single sequence in the form pseudonymized DICOM files:
 
 |   | Sequence                                      | Folder name |
 |---|:----------------------------------------------|:------------|
