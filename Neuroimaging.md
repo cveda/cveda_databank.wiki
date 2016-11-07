@@ -1,7 +1,9 @@
-Acquisition centres send a single imaging dataset per subject. A dataset shall be uploaded as a ZIP files containing the following folders, each folder contains a single sequence in the form pseudonymized DICOM files.
+Acquisition centres send a single imaging dataset per subject. A dataset shall be uploaded as a ZIP files containing folders, each folder containing a single sequence in the form pseudonymized DICOM files.
 
 MRI sequences
 =============
+
+This is the list of MRI sequences used during neuroimaging sessions (as of c-VEDA baseline):
 
 |   | Sequence                                      | Folder name |
 |---|:----------------------------------------------|:------------|
@@ -10,7 +12,18 @@ MRI sequences
 | 3 | 3D T1 weighted volume                         | **T1w**     |
 | 4 | Resting state fMRI                            | **rest**    |
 | 5 | B0 mapping, if available                      | **B0_map**  |
-| 6 | DTI                                           | **dti**     |
-| 7 | DTI - reversed                                | **dti_rev** |
+| 6 | DTI                                           | **dwi**     |
+| 7 | DTI - reversed                                | **dwi_rev** |
 | 8 | 2D fast FLAIR                                 | **FLAIR**   |
 | 9 | 2D T2 weighted                                | **T2w**     |
+
+The structure of the ZIP file shall be as follows:
+
+    120003456789.zip
+    ├── T1w
+    ├── rest
+    ├── B0_map
+    ├── dwi
+    ├── dwi_rev
+    ├── FLAIR
+    └── T2w
