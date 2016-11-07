@@ -3,7 +3,7 @@ Acquisition centres send a single imaging dataset per subject. A dataset shall b
 MRI sequences
 =============
 
-The following MRI sequences are planned during a single neuroimaging session (as of c-VEDA baseline):
+Acquisition centres will run the following MRI sequences during a single neuroimaging session (as of c-VEDA baseline):
 
 |   | Sequence                                      | Folder name |
 |---|:----------------------------------------------|:------------|
@@ -17,7 +17,7 @@ The following MRI sequences are planned during a single neuroimaging session (as
 | 8 | 2D fast FLAIR                                 | **FLAIR**   |
 | 9 | 2D T2 weighted                                | **T2w**     |
 
-The structure of the ZIP file containing anonymized DICOM files produced during an imaging session shall be as follows:
+DICOM files from the imaging sessions are anonymized and packed in a ZIP file. The structure of the ZIP file shall be as follows:
 
     120003456789.zip
     ├── T1w
