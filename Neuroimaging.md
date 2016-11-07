@@ -1,6 +1,8 @@
 MRI sequences - c-VEDA baseline
 ===============================
 
+Acquisition centres send datasets as ZIP files containing the following folders, one sequence per folder:
+
 |   | Sequence                                      | Folder name |
 |---|:----------------------------------------------|:------------|
 | 1 | Scout image                                   | **SCOUT**   |
