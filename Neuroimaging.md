@@ -1,7 +1,6 @@
 Acquisition centres send a single imaging dataset per subject. A dataset shall be uploaded as a ZIP files containing folders, each folder containing a single sequence in the form anonymized DICOM files.
 
-MRI sequences
-=============
+## MRI sequences
 
 Acquisition centres will run the following MRI sequences during a single neuroimaging session (as of c-VEDA baseline):
 
