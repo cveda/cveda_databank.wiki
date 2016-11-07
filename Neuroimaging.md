@@ -1,4 +1,4 @@
-Acquisition centres send a single imaging dataset per subject. A dataset shall be uploaded as a ZIP files containing folders, each folder containing a single sequence in the form pseudonymized DICOM files.
+Acquisition centres send a single imaging dataset per subject. A dataset shall be uploaded as a ZIP files containing folders, each folder containing a single sequence in the form anonymized DICOM files.
 
 MRI sequences
 =============
@@ -17,7 +17,7 @@ The following MRI sequences are planned during a single neuroimaging session (as
 | 8 | 2D fast FLAIR                                 | **FLAIR**   |
 | 9 | 2D T2 weighted                                | **T2w**     |
 
-The structure of the ZIP file shall be as follows:
+The structure of the ZIP file containing anonymized DICOM files produced during an imaging session shall be as follows:
 
     120003456789.zip
     ├── T1w
