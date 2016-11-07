@@ -4,9 +4,9 @@ This section describes the generation of _PSC1_ and _PSC2_ codes for the c-VEDA 
 
 The intermediate and final files listed in this section are stored under **`/cveda/databank/framework/psc`**.
 
-# PSC1 code generation
+## PSC1 code generation
 
-## 10-digit code generation
+### 10-digit code generation
 
 We first used Python script [`cveda_databank/psc/generate_psc1.py`](https://github.com/cveda/cveda_databank/blob/master/psc/generate_psc1.py) to generate 10-digit codes such as:
 * the first 3 digits are 0, followed by a non-zero digit,
@@ -16,7 +16,7 @@ We first used Python script [`cveda_databank/psc/generate_psc1.py`](https://gith
 generate_psc1.py > psc1-10-digit-3-zero.txt
 ```
 
-## 12-digit code creation and assignment to centres
+### 12-digit code creation and assignment to centres
 
 We assigned batches of the above 10-digit codes to c-VEDA centres by prepending a 2-digit code specific to each centre, as described in the following table, resulting in 12-digit PSC1 codes.
 
@@ -42,9 +42,9 @@ sed -n -e '6051,7550{s/^/16/p}' psc1-10-digit-3-zero.txt > PSC1_NIMHANS_2016-07-
 sed -n -e '7551,9500{s/^/17/p}' psc1-10-digit-3-zero.txt > PSC1_SJRI_2016-07-05.txt
 sed -n -e '9501,10000{s/^/18/p}' psc1-10-digit-3-zero.txt > PSC1_MUMBAI_2016-07-05.txt
 ```
-# PSC2 code generation
+## PSC2 code generation
 
-## 10-digit code generation
+### 10-digit code generation
 
 We used Python script [`cveda_databank/psc/generate_psc2.py`](https://github.com/cveda/cveda_databank/blob/master/psc/generate_psc2.py) to generate 10-digit codes such as:
 * the first 2 digits are 0, followed by a non-zero digit,
@@ -62,7 +62,7 @@ cat psc2-10-digit-2-zero.tmp | egrep -v '(1111|2222|3333|4444|5555|6666|7777|888
 rm psc2-10-digit-2-zero.tmp
 ```
 
-## PSC1–PSC2 conversion table
+### PSC1–PSC2 conversion table
 
 Since we have 10,000 PSC1 codes, use the first 10,000 of the above 100,000 10-digit PSC2 codes, prepend “00” to obtain 12-digit codes, and shuffle them so that we cannot easily infer the conversion table:
 ```shell
