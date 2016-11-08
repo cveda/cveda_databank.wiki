@@ -1,4 +1,4 @@
-We shall describe in this wiki software usage for databank operations of the c-VEDA project.
+We discuss here software infrastructure for databank operations of the c-VEDA project.
 
 ## Recruitment and acquisition centres
 
