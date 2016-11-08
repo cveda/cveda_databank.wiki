@@ -8,7 +8,7 @@ The databank team will collect, curate, and publish data from the following recr
 |---:|-------------|-------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|-----|
 | 11 | CHANDIGARH  | [Postgraduate Institute of Medical Education & Research](http://pgimer.edu.in/)           | [Chandigarh](https://www.google.co.in/maps/place/Chandigarh), Punjab             |  ✓  |
 | 12 | MANIPUR     | [Regional Institute of Medical Sciences](http://www.rims.edu.in/)                         | [Imphal](https://www.google.co.in/maps/place/Imphal), Manipur                    |     |
-| 13 | KOLKATA     | [Indian Council of Medical Research](http://icmr.nic.in/)                                 | [Kolkata](https://www.google.co.in/maps/place/Kolkata), West Bengal              |  ✓  |
+| 13 | KOLKATA     | [Indian Council of Medical Research](http://icmr.nic.in/)                                 | [Kolkata](https://www.google.co.in/maps/place/Kolkata), West Bengal              |     |
 | 14 | RISHIVALLEY | [Rishi Valley Rural Health Centre](http://www.rishivalley.org/rural_health/overview.html) | [Rishy Valley](https://www.google.co.in/maps/place/Rishi+Valley), Andhra Pradesh |     |
 | 15 | MYSURU      | [Holdworth Memorial Hospital](http://csihmh.com/)                                         | [Mysuru](https://www.google.co.in/maps/place/Mysuru), Karnataka                  |  ✓  |
 | 16 | NIMHANS     | [NIMHANS](http://www.nimhans.ac.in/)                                                      | [Bengaluru](https://www.google.co.in/maps/place/Bengaluru), Karnataka            |  ✓  |
