@@ -1,8 +1,8 @@
-Acquisition centres send a single imaging dataset per subject. A dataset shall be uploaded as a ZIP files containing folders, each folder containing a single sequence in the form anonymized DICOM files.
+Acquisition centers send a single imaging dataset per subject. A dataset shall be uploaded as a ZIP files containing folders, each folder containing a single sequence in the form of anonymized DICOM files.
 
 ## MRI sequences
 
-Acquisition centres will run the following MRI sequences during a single neuroimaging session (as of c-VEDA baseline):
+Acquisition centers will run the following MRI sequences during a single neuroimaging session (as of c-VEDA baseline):
 
 |   | Sequence                                      | Folder name |
 |---|:----------------------------------------------|:------------|
@@ -26,3 +26,13 @@ DICOM files from the imaging sessions are anonymized and packed in a ZIP file. T
     ├── dwi_rev
     ├── FLAIR
     └── T2w
+
+## DICOM files
+
+We expect some information in specific DICOM tags, depending on the acquisition site:
+
+| ID | Acquisition centre                   | DICOM tag for PSC1 code         |
+|----|:-------------------------------------|---------------------------------|
+| 12 | [CHANDIGARH](http://pgimer.edu.in/)  | (0010,0020) _Patient ID_        |
+| 15 | [MYSURU](http://csihmh.com/)         |                                 |
+| 16 | [NIMHANS](http://www.nimhans.ac.in/) |                                 |
