@@ -16,6 +16,8 @@ Acquisition centers will run the following MRI sequences during a single neuroim
 | 8 | 2D fast FLAIR                                 | **FLAIR**   |
 | 9 | 2D T2 weighted                                | **T2w**     |
 
+## DICOM files
+
 DICOM files from the imaging sessions are anonymized and packed in a ZIP file. The structure of the ZIP file shall be as follows:
 
     120003456789.zip
@@ -26,8 +28,6 @@ DICOM files from the imaging sessions are anonymized and packed in a ZIP file. T
     ├── dwi_rev
     ├── FLAIR
     └── T2w
-
-## DICOM files
 
 We expect information in specific DICOM tags, depending on the acquisition site:
 
