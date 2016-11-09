@@ -29,7 +29,7 @@ DICOM files from the imaging sessions are anonymized and packed in a ZIP file. T
 
 ## DICOM files
 
-We expect some information in specific DICOM tags, depending on the acquisition site:
+We expect information in specific DICOM tags, depending on the acquisition site:
 
 | ID | Acquisition centre                   | DICOM tag for PSC1 code         |
 |----|:-------------------------------------|---------------------------------|
