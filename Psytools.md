@@ -1,6 +1,6 @@
-We use [Psytools](https://www.delosis.com/) questionnaire to collect demographics, clinical and environmental data.
+We use [Psytools](https://www.delosis.com/) questionnaires to collect demographics, clinical and environmental data.
 
-Here we merely describe how questionnaires are downloaded from the Delosis server as CSV files, then anonymized and further pseudonymized.
+Here we merely describe how questionnaires are downloaded from the [Delosis server](https://psytools.delosis.com/sma/) as CSV files, then anonymized and further pseudonymized.
 
 ## Download questionnaires
 
