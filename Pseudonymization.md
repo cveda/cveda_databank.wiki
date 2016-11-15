@@ -8,12 +8,12 @@ The intermediate and final files listed in this section are stored under **`/cve
 
 ### 10-digit code generation
 
-We first used Python script [`cveda_databank/psc/generate_psc1.py`](https://github.com/cveda/cveda_databank/blob/master/psc/generate_psc1.py) to generate 10-digit codes such as:
+We first used Python script [`cveda_databank/psc/cveda_generate_psc1.py`](https://github.com/cveda/cveda_databank/blob/master/psc/cveda_generate_psc1.py) to generate 10-digit codes such as:
 * the first 3 digits are 0, followed by a non-zero digit,
 * the [Damerau–Levenshtein distance](https://en.wikipedia.org/wiki/Damerau%E2%80%93Levenshtein_distance) between codes is at least 3.
 
 ```shell
-generate_psc1.py > psc1-10-digit-3-zero.txt
+cveda_generate_psc1.py > psc1-10-digit-3-zero.txt
 ```
 
 ### 12-digit code creation and assignment to centres
@@ -46,14 +46,14 @@ sed -n -e '9501,10000{s/^/18/p}' psc1-10-digit-3-zero.txt > PSC1_MUMBAI_2016-07-
 
 ### 10-digit code generation
 
-We used Python script [`cveda_databank/psc/generate_psc2.py`](https://github.com/cveda/cveda_databank/blob/master/psc/generate_psc2.py) to generate 10-digit codes such as:
+We used Python script [`cveda_databank/psc/cveda_generate_psc2.py`](https://github.com/cveda/cveda_databank/blob/master/psc/cveda_generate_psc2.py) to generate 10-digit codes such as:
 * the first 2 digits are 0, followed by a non-zero digit,
 * the [Damerau–Levenshtein distance](https://en.wikipedia.org/wiki/Damerau%E2%80%93Levenshtein_distance) between codes is at least 3,
 * the PSC2 codes of the Imagen project (file `psc2-imagen.txt` below) are taken into account as existing codes and not re-used in c-VEDA.
 
 We let this script run until obtaining in excess of 100,000 10-digit codes, then killed it:
 ```shell
-cat psc1-10-digit-3-zero.txt psc2-imagen.txt | generate_psc2.py > psc2-10-digit-2-zero.tmp
+cat psc1-10-digit-3-zero.txt psc2-imagen.txt | cveda_generate_psc2.py > psc2-10-digit-2-zero.tmp
 ```
 
 Then we discarded codes containing sequences of 4 repeating digits and kept exactly 100,000 10-digit PSC2 codes:
