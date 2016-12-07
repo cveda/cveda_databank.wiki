@@ -19,7 +19,7 @@ The databank team will collect, curate, and publish data from the following recr
 
 * Acquisition centres collect clinical and environmental data using [Psytools](https://www.delosis.com/). The databank team download CSV files pseudonymized with _[[PSC1|Pseudonymization]]_ codes directly from the [Delosis server](https://psytools.delosis.com/sma/).
 * Acquisition centres pseudonymize biological samples at the source using _[[PSC1|Pseudonymization]]_ codes. The c-VEDA biobank team collect samples and collate genetic data before sending them to the databank.
-* Acquisition centres anonymize DICOM files before sending them to the project databank. Again subjects are identified by their _[[PSC1|Pseudonymization]]_ code only.
+* Acquisition centres anonymize DICOM files before sending them to the databank. Again subjects are identified by their _[[PSC1|Pseudonymization]]_ code only.
 
 ## Databank operations
 
