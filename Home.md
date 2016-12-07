@@ -15,6 +15,10 @@ The databank team will collect, curate, and publish data from the following recr
 | 17 | SJRI        | [St. John's Research Institute](http://www.sjri.res.in/)                        | [Bengaluru](https://www.google.co.in/maps/place/Bengaluru), Karnataka            | —                                                                                                            |
 | 18 | MUMBAI      | [Centre for the Study of Social Change](https://www.facebook.com/NGOCSSC/)      | [Mumbai](https://www.google.co.in/maps/place/Mumbai), Maharashtra                | —                                                                                                            |
 
+## DICOM file anonymization
+
+Acquisition centres anonymize DICOM files with [DICOM Editor](http://www.dvtk.org/dicom/editor/) before sending them to the project databank. Subjects are identified by their _[[PSC1|Pseudonymization]]_ code only.
+
 ## Databank operations
 
 System software has been installed on the c-VEDA server as described in file **`/cveda/databank/framework/INSTALL.txt`**.
