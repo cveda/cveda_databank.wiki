@@ -17,7 +17,7 @@ The databank team will collect, curate, and publish data from the following recr
 
 ## DICOM file anonymization
 
-Acquisition centres anonymize DICOM files with [DICOM Editor](http://www.dvtk.org/dicom/editor/) before sending them to the project databank. Subjects are identified by their _[[PSC1|Pseudonymization]]_ code only.
+Acquisition centres anonymize DICOM files with [DICOM Editor](http://mircwiki.rsna.org/index.php?title=DicomEditor) before sending them to the project databank. Subjects are identified by their _[[PSC1|Pseudonymization]]_ code only.
 
 ## Databank operations
 
