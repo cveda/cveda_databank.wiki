@@ -15,9 +15,11 @@ The databank team will collect, curate, and publish data from the following recr
 | 17 | SJRI        | [St. John's Research Institute](http://www.sjri.res.in/)                        | [Bengaluru](https://www.google.co.in/maps/place/Bengaluru), Karnataka            | —                                                                                                            |
 | 18 | MUMBAI      | [Centre for the Study of Social Change](https://www.facebook.com/NGOCSSC/)      | [Mumbai](https://www.google.co.in/maps/place/Mumbai), Maharashtra                | —                                                                                                            |
 
-## DICOM file anonymization
+## From acquisition centres to databank
 
-Acquisition centres anonymize DICOM files with [DICOM Editor](http://mircwiki.rsna.org/index.php?title=DicomEditor) before sending them to the project databank. Subjects are identified by their _[[PSC1|Pseudonymization]]_ code only.
+* Acquisition centres collect clinical data using [Psytools](https://www.delosis.com/). The databank team download CSV files pseudonymized with _[[PSC1|Pseudonymization]]_ codes directly from the [Delosis server](https://psytools.delosis.com/sma/).
+* Acquisition centres pseudonymize biological samples at the source using _[[PSC1|Pseudonymization]]_ codes. The c-VEDA biobank team collect samples and collate genetic data before sending them to the databank.
+* Acquisition centres anonymize DICOM files before sending them to the project databank. Again subjects are identified by their _[[PSC1|Pseudonymization]]_ code only.
 
 ## Databank operations
 
