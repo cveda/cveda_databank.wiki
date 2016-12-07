@@ -16,7 +16,7 @@ Acquisition centres will run the following MRI sequences during a single neuroim
 | 8 | 2D fast FLAIR                                 | *FLAIR*     |
 | 9 | 2D T2 weighted                                | *T2w*       |
 
-DICOM files from the imaging sessions are anonymized and packed in a ZIP file. The structure of the ZIP file shall be as follows:
+DICOM files from the imaging sessions are packed in a ZIP file. The structure of the ZIP file shall be as follows:
 
     120003456789.zip
     ├── T1w
@@ -27,9 +27,9 @@ DICOM files from the imaging sessions are anonymized and packed in a ZIP file. T
     ├── FLAIR
     └── T2w
 
-## DICOM files
+## Anoymization
 
-We expect information in specific DICOM tags, depending on the acquisition site:
+Acquisition centres use [DICOM Editor](http://mircwiki.rsna.org/index.php?title=DicomEditor) to anonymize DICOM files before sending them to the databank. Subjects are then identified by their _PSC1_ code only. The databank expect minimal information in specific DICOM tags, depending on the acquisition site:
 
 | ID | Acquisition centre                   | DICOM tag for PSC1 code         | DICOM tag for series             |
 |----|:-------------------------------------|---------------------------------|----------------------------------|
