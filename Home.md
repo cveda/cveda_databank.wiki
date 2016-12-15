@@ -4,7 +4,7 @@ We discuss here software infrastructure for databank operations of the c-VEDA pr
 
 The databank team will collect, curate, and publish data from the following recruitment and acquisition centres:
 
-| ID | CENTRE      | Affiliation                                                                     | Location                                                                         | MRI                                                                                                          |
+| ID | CENTRE      | Site                                                                            | Location                                                                         | MRI                                                                                                          |
 |---:|-------------|---------------------------------------------------------------------------------|----------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
 | 11 | CHANDIGARH  | [Postgraduate Institute of Medical Education & Research](http://pgimer.edu.in/) | [Chandigarh](https://www.google.co.in/maps/place/Chandigarh), Punjab             | [Siemens Verio](https://www.healthcare.siemens.com/magnetic-resonance-imaging/3t-mri-scanner/magnetom-verio) |
 | 12 | MANIPUR     | [Regional Institute of Medical Sciences](http://www.rims.edu.in/)               | [Imphal](https://www.google.co.in/maps/place/Imphal), Manipur                    | —                                                                                                            |
