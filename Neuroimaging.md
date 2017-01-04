@@ -29,10 +29,10 @@ DICOM files from the imaging sessions are packed in a ZIP file. The structure of
 
 ## Anoymization
 
-Acquisition centres use [DICOM Editor](http://mircwiki.rsna.org/index.php?title=DicomEditor) to anonymize neuroimaging data. Data sent to the databank identify subjects by their _PSC1_ code only. The databank team expect minimal information in specific DICOM tags, depending on the acquisition site:
+Acquisition centres use [DicomEditor](http://mircwiki.rsna.org/index.php?title=DicomEditor) to anonymize neuroimaging data. Data sent to the databank identify subjects by their _PSC1_ code only. The databank team expect minimal information in specific DICOM tags, depending on the acquisition site:
 
 | ID | Acquisition centre                   | DICOM tag for PSC1 code         | DICOM tag for series             |
 |----|:-------------------------------------|---------------------------------|----------------------------------|
 | 12 | [CHANDIGARH](http://pgimer.edu.in/)  | (0010,0020) _Patient ID_        | (0008,103E) _Series Description_ |
 | 15 | [MYSURU](http://csihmh.com/)         |                                 | (0008,103E) _Series Description_ |
-| 16 | [NIMHANS](http://www.nimhans.ac.in/) | (0010,0020) _Patient ID_        | (0008,103E) _Series Description_ |
+| 16 | [NIMHANS](http://www.nimhans.ac.in/) | (0020,4000) _Image Comments_<br/>(0010,0020) _Patient ID_ (during pilot phase without RIS) | (0008,103E) _Series Description_ |
