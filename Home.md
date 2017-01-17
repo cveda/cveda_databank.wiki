@@ -33,4 +33,4 @@ git clone https://github.com/cveda/cveda_databank.git
 Databank operations, based on the above application software, are described in specific pages:
 * [[Pseudonymization]]: generate _PSC1_ and _PSC2_ codes.
 * [[Psytools]]: download and anonymize [Psytools](https://www.delosis.com/) questionnaires from Delosis servers.
-* [[Neuroimaging]]: collect and process MRI data from acquisition centres.
+* [Neuroimaging](https://github.com/cveda/cveda_mri/wiki): collect and process MRI data from acquisition centres.
