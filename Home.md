@@ -1,4 +1,4 @@
-We discuss here software infrastructure for databank operations of the c-VEDA project.
+We discuss software infrastructure for databank operations of the c-VEDA project.
 
 ## Recruitment and acquisition centres
 
