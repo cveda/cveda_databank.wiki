@@ -4,10 +4,8 @@ Here we merely describe how questionnaires are downloaded from the [Delosis serv
 
 ## Download questionnaires
 
-Store identifiers for the Delosis server in the [**`.netrc`**](https://www.gnu.org/software/inetutils/manual/html_node/The-_002enetrc-file.html) file of the service account on the c-VEDA server:
-```
-~/.netrc
-```
+Store identifiers for the Delosis server in the [**`~/.netrc`**](https://www.gnu.org/software/inetutils/manual/html_node/The-_002enetrc-file.html) file of the service account on the c-VEDA server:
+
 Install Ubuntu package ***moreutils*** which provides ***`ts`*** and create a specific directory for log files:
 ```shell
 sudo apt-get install moreutils
