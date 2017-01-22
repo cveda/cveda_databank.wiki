@@ -27,3 +27,16 @@ EOF
 The goal is to further de-identify questionnaires by:
  1. substituting subject age in days for questionnaire dates,
  2. removing columns with possibly sensitive information (date of birth) or useless information (`id_check_gender`, `ID_check_gender`, `id_check_dob`, `ID_check_dob` should only be used for error checking with PSC1 codes and not used with PSC2).
+
+
+## Codebook, format and units
+
+There is no codebook yet. Field `Trial result` in CSV files exported from Psytools includes:
+* dates (format is `dd-mm-yyyy`),
+* measures of length (formatting rules are quite loose and include `12.3 inch`, `12.3INCH`, `12.3CM`, `12.3 cms`, `12.3` which requires extensive curation to extract useful information),
+* integers,
+* floats,
+* a choice of `F` and `M` for gender
+* ...
+
+This needs to be improved as questionnaires mature.
