@@ -26,4 +26,4 @@ EOF
 
 The goal is to further de-identify questionnaires by:
  1. substituting subject age in days for questionnaire dates,
- 2. removing columns with useless and possibly sensitive information.
+ 2. removing columns with possibly sensitive information (date of birth) or useless information (`id_check_gender`, `ID_check_gender`, `id_check_dob`, `ID_check_dob` should only be used for error checking with PSC1 codes and not used with PSC2).
