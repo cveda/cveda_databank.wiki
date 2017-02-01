@@ -38,9 +38,9 @@ age_in_days = date_of_event - date_of_birth
 
 The authoritative sources for the date of birth are Psytools questions `ACEIQ_C2` and `PHIR_01`. In case these sources provide different values or no values, an additional Excel file is provided (_`PSC 1 code & D-O-B.xlsx`_ as of 2017-02-01) that contains results from further investigations. If no value is given at all, neither from the authoritative sources nor the additional Excel file, dates are erased; in such cases researchers fall back on other questions that specifically ask for the age in years.
 
-## Anonymize and pseudonymize questionnaires
+## De-identification
 
-The goal is to further de-identify questionnaires:
+The goal is to further de-identify Psytools questionnaires using further pseudonymization and anonymization techniques:
  1. PSC1 codes are converted to PSC2 codes in field `User code`.
  2. We remove cross-checking questions without scientific purpose from all Psytools questionnaires. Specifically questions `id_check_gender`, `ID_check_gender`, `id_check_dob`, `ID_check_dob` should only be used for error checking with PSC1 codes and not used with PSC2).
  3. We substitute age of subject in days for dates, as described above:
