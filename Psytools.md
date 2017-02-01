@@ -45,7 +45,7 @@ The goal is to further de-identify Psytools questionnaires using further pseudon
  2. We remove cross-checking questions without scientific purpose from all Psytools questionnaires. Specifically questions `id_check_gender`, `ID_check_gender`, `id_check_dob`, `ID_check_dob` should only be used for error checking with PSC1 codes and not used with PSC2).
  3. We substitute age of subject in days for dates, as described above:
     * in time stamps `Completed Timestamp` and `Processed Timestamp` for all questions,
-    * for questions `ACEIQ_C3`, `PDS_07a`, `PHIR_01` and `PHIR_02`.
+    * in field `Trial result` of questions `ACEIQ_C3`, `PDS_07a`, `PHIR_01` and `PHIR_02`.
  4. In the future we may remove or sanitize other questions, if they contain other sensitive information such as names.
 
 ## Codebook, format and units
