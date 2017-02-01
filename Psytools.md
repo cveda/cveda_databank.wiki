@@ -36,7 +36,7 @@ date_of_event = timestamp_of_event.date()
 age_in_days = date_of_event - date_of_birth
 ```
 
-The authoritative sources for the date of birth (DOB) are Psytools questions `ACEIQ_C2` and `PHIR_01`. In case these sources provide different values or no values, an additional Excel file is provided (_`PSC 1 code & D-O-B.xlsx`_ as of 2017-02-01) that contains results from further investigations. If no value is given at all, neither from the authoritative sources or the additional Excel file, dates are erased; in such cases researchers fall back on other questions that specifically ask for the age in years.
+The authoritative sources for the date of birth (DOB) are Psytools questions `ACEIQ_C2` and `PHIR_01`. In case these sources provide different values or no values, an additional Excel file is provided (_`PSC 1 code & D-O-B.xlsx`_ as of 2017-02-01) that contains results from further investigations. If no value is given at all, neither from the authoritative sources nor the additional Excel file, dates are erased; in such cases researchers fall back on other questions that specifically ask for the age in years.
 
 ## Anonymize and pseudonymize questionnaires
 
