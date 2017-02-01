@@ -22,7 +22,7 @@ EOF
 
 ## Date of birth
 
-We rely on the date of birth to further anonymize questionnaires, by changing the date of all events related to a subject (be it a child or a parent) into an age in days at the event. For that we subtract the date of the event to the date of birth. Here is an example of typical Python code:
+We rely on the date of birth (DOB) to further anonymize questionnaires, by changing the date of all events related to a subject (be it a child or a parent) into an age in days at the event. For that we subtract the date of the event to the date of birth. Here is an example of typical Python code:
 ```
 from datetime import datetime
 from cveda_databank import DOB_FROM_PSC1
@@ -36,7 +36,7 @@ date_of_event = timestamp_of_event.date()
 age_in_days = date_of_event - date_of_birth
 ```
 
-The authoritative sources for the date of birth (DOB) are Psytools questions `ACEIQ_C2` and `PHIR_01`. In case these sources provide different values or no values, an additional Excel file is provided (_`PSC 1 code & D-O-B.xlsx`_ as of 2017-02-01) that contains results from further investigations. If no value is given at all, neither from the authoritative sources nor the additional Excel file, dates are erased; in such cases researchers fall back on other questions that specifically ask for the age in years.
+The authoritative sources for the date of birth are Psytools questions `ACEIQ_C2` and `PHIR_01`. In case these sources provide different values or no values, an additional Excel file is provided (_`PSC 1 code & D-O-B.xlsx`_ as of 2017-02-01) that contains results from further investigations. If no value is given at all, neither from the authoritative sources nor the additional Excel file, dates are erased; in such cases researchers fall back on other questions that specifically ask for the age in years.
 
 ## Anonymize and pseudonymize questionnaires
 
