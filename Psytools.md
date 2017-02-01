@@ -42,7 +42,7 @@ The authoritative sources for the date of birth are Psytools questions `ACEIQ_C2
 
 The goal is to further de-identify questionnaires:
  1. PSC1 codes are converted to PSC2 codes in field `User code`.
- 2. We remove cross-checking questions without scientific purpose from all Psytools questionnaires. Specifically questions `id_check_gender`, `ID_check_gender`, `id_check_dob`, `ID_check_dob` should only be used for error checking with PSC1 codes and not used with PSC2),
+ 2. We remove cross-checking questions without scientific purpose from all Psytools questionnaires. Specifically questions `id_check_gender`, `ID_check_gender`, `id_check_dob`, `ID_check_dob` should only be used for error checking with PSC1 codes and not used with PSC2).
  3. We substitute age of subject in days for dates, as described above:
     * in time stamps `Completed Timestamp` and `Processed Timestamp` for all questions,
     * for questions `ACEIQ_C3`, `PDS_07a`, `PHIR_01` and `PHIR_02`.
