@@ -20,12 +20,33 @@ sudo crontab -u databank - <<EOF
 EOF
 ```
 
+## Date of birth
+
+We rely on the date of birth to further anonymize questionnaires, by changing the date of all events related to a subject (be it a child or a parent) into an age in days at the event. For that we subtract the date of the event to the date of birth. Here is an example of typical Python code:
+```
+from datetime import datetime
+from cveda_databank import DOB_FROM_PSC1
+
+psc1 = '110001234567'
+
+date_of_birth = DOB_FROM_PSC1[psc1]
+
+timestamp_of_event = datetime.strptime(event, '%Y-%m-%d %H:%M:%S.%f')
+date_of_event = timestamp_of_event.date()
+age_in_days = date_of_event - date_of_birth
+```
+
+The authoritative sources for the date of birth (DOB) are Psytools questions `ACEIQ_C2` and `PHIR_01`. In case these sources provide different values or no values, an additional Excel file is provided (_`PSC 1 code & D-O-B.xlsx`_ as of 2017-02-01) that contains results from further investigations. If no value is given at all, neither from the authoritative sources or the additional Excel file, dates are erased; in such cases researchers fall back on other questions that specifically ask for the age in years.
+
 ## Anonymize and pseudonymize questionnaires
 
-The goal is to further de-identify questionnaires by:
- 1. substituting subject age in days for questionnaire dates,
- 2. removing columns with possibly sensitive information (date of birth) or useless information (`id_check_gender`, `ID_check_gender`, `id_check_dob`, `ID_check_dob` should only be used for error checking with PSC1 codes and not used with PSC2).
-
+The goal is to further de-identify questionnaires:
+ 1. PSC1 codes are converted to PSC2 codes in field `User code`.
+ 2. We remove cross-checking questions without scientific purpose from all Psytools questionnaires. Specifically questions `id_check_gender`, `ID_check_gender`, `id_check_dob`, `ID_check_dob` should only be used for error checking with PSC1 codes and not used with PSC2),
+ 3. We substitute age of subject in days for dates, as described above:
+    * in time stamps `Completed Timestamp` and `Processed Timestamp` for all questions,
+    * for questions `ACEIQ_C3`, `PDS_07a`, `PHIR_01` and `PHIR_02`.
+ 4. In the future we may remove or sanitize other questions, if they contain other sensitive information such as names.
 
 ## Codebook, format and units
 
