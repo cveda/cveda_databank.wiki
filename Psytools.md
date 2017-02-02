@@ -36,7 +36,7 @@ date_of_event = timestamp_of_event.date()
 age_in_days = date_of_event - date_of_birth
 ```
 
-The authoritative sources for the date of birth are Psytools questions `ACEIQ_C2` and `PHIR_01`. In case these sources provide different values or no values, an additional Excel file is provided (_`PSC 1 code & D-O-B.xlsx`_ as of 2017-02-01) that contains results from further investigations. If no value is given at all, neither from the authoritative sources nor the additional Excel file, dates are erased; in such cases researchers fall back on other questions that specifically ask for the age in years.
+Initially, the authoritative sources for the date of birth used to be Psytools questions `ACEIQ_C2` and `PHIR_01`. Unfortunately there were discrepancies and no way to decide. An additional Excel file is now provided (_`PSC1_DOB_2017-01-21.xlsx`_ as of this writing) that contains results from further investigations. This will probably be the authoritative source for date of birth. Because new discrepancies were in turn detected in the Excel file itself, I have written script [mri/cveda_mri_collect.py](mri/cveda_mri_collect.py) to report discrepancies so that acquisition centres can update the Excel file if possible — the Psytools questionnaires will unfortunately not be updated.
 
 ## De-identification
 
@@ -52,7 +52,7 @@ The goal is to further de-identify Psytools questionnaires using further pseudon
 
 There is no codebook yet. Field `Trial result` in CSV files exported from Psytools includes:
 * dates (format is `dd-mm-yyyy`),
-* measures of length (formatting rules are quite loose and include `12.3 inch`, `12.3INCH`, `12.3CM`, `12.3 cms`, `12.3` which requires extensive curation to extract useful information),
+* measures of length (formatting rules are currently quite loose and include `12.3 inch`, `12.3INCH`, `12.3CM`, `12.3 cms`, `12.3` which would require extensive curation to extract useful information),
 * integers,
 * floats,
 * a choice of `F` and `M` for gender
