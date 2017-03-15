@@ -4,11 +4,11 @@ We discuss software infrastructure for databank operations of the c-VEDA project
 
 The c-VEDA project is an accelerated longitudinal study. Participants are organized into 3 age bands which may be administered different instruments:
 
-| ID | Age band    | Age range |
-|:--:|-------------|----------:|
-| C1 | Children    |      6-11 |
-| C2 | Adolescents |     12-17 |
-| C3 | Adults      |     18-23 |
+| Age band ID | Age band name | Age range |
+|:-----------:|---------------|----------:|
+|      C1     | Children      |      6-11 |
+|      C2     | Adolescents   |     12-17 |
+|      C3     | Adults        |     18-23 |
 
 The databank team will collect, curate, and publish data from the following recruitment and acquisition centres:
 
