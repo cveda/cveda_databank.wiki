@@ -1,4 +1,10 @@
-We use [Psytools](https://www.delosis.com/) questionnaires to collect demographics, clinical and environmental data.
+We use [Psytools](https://www.delosis.com/) questionnaires to collect demographics, clinical and environmental data. Tasks may differ in each age band:
+
+| Age band ID | Age range | # Psytools tasks |
+|:-----------:|----------:|-----------------:|
+|      C1     |      6-11 |               29 |
+|      C2     |     12-17 |               33 |
+|      C3     |     18-23 |               33 |
 
 Here we merely describe how questionnaires are downloaded from the [Delosis server](https://psytools.delosis.com/sma/) as CSV files, then anonymized and further pseudonymized.
 
