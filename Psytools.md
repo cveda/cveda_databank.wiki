@@ -49,7 +49,7 @@ Tasks may differ in each age band:
 |      C2     |     12-17 |               33 |
 |      C3     |     18-23 |               33 |
 
-Here we merely describe how questionnaires are downloaded from the [Delosis server](https://psytools.delosis.com/sma/) as CSV files, then anonymized and further pseudonymized.
+Details can be found in the _Recruitment and Assessment Administration Manual_ of the c-VEDA project.  Here we merely describe how questionnaires are downloaded from the [Delosis server](https://psytools.delosis.com/sma/) as CSV files, then anonymized and further pseudonymized.
 
 ## Download questionnaires
 
