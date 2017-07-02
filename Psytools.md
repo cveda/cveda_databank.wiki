@@ -1,7 +1,7 @@
 We use [Psytools](https://www.delosis.com/) questionnaires to collect demographics, clinical and environmental data:
 
 | Psytools        | Acronym         | Instrument name |
-|-----------------|-----------------|-----------------|
+|:----------------|:----------------|:----------------|
 | TS              |                 | Testing Situation |
 | SDIM            |                 | Socio-demographic Information and Migration questions |
 | EEQ             |                 | Environmental Exposures Questionnaire |
