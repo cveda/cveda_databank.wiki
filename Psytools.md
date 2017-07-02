@@ -1,4 +1,47 @@
-We use [Psytools](https://www.delosis.com/) questionnaires to collect demographics, clinical and environmental data. Tasks may differ in each age band:
+We use [Psytools](https://www.delosis.com/) questionnaires to collect demographics, clinical and environmental data:
+
+|    | Acronym         | Instrument name |
+|----|-----------------|-----------------|
+|  1 | TS              | Testing Situation |
+|  2 | SDIM            | Socio-demographic Information and Migration questions |
+|  3 | EEQ             | Environmental Exposures Questionnaire |
+|  4 | APQ_CHILD       | [Alabama Parenting Questionnaire](http://fs.uno.edu/pfrick/APQ.html) - Child form |
+|  5 | ACEIQ           | [Adverse Childhood Experiences - International Questionnaire](http://www.who.int/violence_injury_prevention/violence/activities/adverse_childhood_experiences/en/) |
+|  6 | SCQ             | School Climate Questionnaire |
+|  7 | SFQR            | Short Food Questionnaire - Revised |
+|  8 | MINI5KID        | Mini International Neuropsychiatric Interview - KID version |
+|  9 | ASSIST          | [Alcohol, Smoking, and Substance Involvement Screening Test](http://www.who.int/substance_abuse/activities/assist/en/) |
+| 10 | FHQ             | Family History Questionnaire |
+| 11 | MPQ             | Medical Problems Questionnaire |
+| 12 | PDS             | [Physical/Pubertal Developmental Scale](https://dx.doi.org/10.1007/BF01537962) |
+| 13 | DS              | Digit Span |
+| 14 | CORSI           | [Corsi block tapping test](http://digitool.library.mcgill.ca/R/?func=dbin-jump-full&object_id=93903) |
+| 15 | KIRBY           | [Now-or-later test](https://www.ncbi.nlm.nih.gov/pubmed/10100392) |
+| 16 | TMT             | Trail Making Test |
+| 17 | WCST            | Wisconsin Card Sorting Test |
+| 18 | SST             | Stop Signal Task |
+| 19 | BART            | [Balloon Analogue Risk Task](https://www.ncbi.nlm.nih.gov/pubmed/12075692) |
+| 20 | ERT             | [Emotion Recognition Task](https://dx.doi.org/10.2466/PMS.104.2.589-598) |
+| 21 | SOCRATIS        | [Social Cognition RAting Tools in Indian Setting](https://doi.org/10.1016/j.ajp.2011.05.014) |
+| 22 | ANTHROPOMETRY   | Anthropometry |
+| 23 | PHIR            | Pregnancy History Interview - Revised |
+| 24 | IFVCS           | [Indian Family Violence and Control Scale](https://doi.org/10.1371/journal.pone.0148120) |
+| 25 | CBQ_PARENT      | Childhood Behaviour Questionnaire |
+| 26 | APQ_PARENT      | [Alabama Parenting Questionnaire](http://fs.uno.edu/pfrick/APQ.html)  - Parent form |
+| 27 | SDQ_PARENT      | Strengths and Difficulties Questionnaire - Parent version |
+| 28 | SDQ_CHILD       | Strengths and Difficulties Questionnaire - Child version |
+| 29 | _SDQ Adult ?_   | Strengths and Difficulties Questionnaire - Adult version |
+| 30 | DEBRIEF         | Debrief proforma |
+| 31 | AAQ             | [Adolescent Attachment Questionnaire](https://doi.org/10.1023/A:1022891225542) |
+| 32 | SCAMP_SELF      | [Study of Cognition, Adolescents and Mobile Phones](http://www.scampstudy.org) - self report questionnaire |
+| 33 | SCAMP_PARENT    | [Study of Cognition, Adolescents and Mobile Phones](http://www.scampstudy.org) - parent questionnaire |
+| 34 | EATQr           | [Early Adolescent Temperament Questionnaire](https://doi.org/10.1177/0272431692012002002) - [Revised](https://research.bowdoin.edu/rothbart-temperament-questionnaires/instrument-descriptions/the-early-adolescent-temperament-questionnaire/) |
+| 35 | PBI             | [Parental Bonding Instrument](https://doi.org/10.1111/j.2044-8341.1979.tb02487.x) |
+| 36 |                 | [Adult Temperament Questionnaire](https://doi.org/10.1016/j.jrp.2006.11.002) |
+| 37 | BIG5            | Big Five Personality Test |
+| 38 | MINI5           | [Mini International Neuropsychiatric Interview](https://doi.org/10.1016/S0924-9338(97)83296-8) - version 5 |
+
+Tasks may differ in each age band:
 
 | Age band ID | Age range | # Psytools tasks |
 |:-----------:|----------:|-----------------:|
