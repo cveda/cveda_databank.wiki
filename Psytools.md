@@ -19,7 +19,6 @@ We use [Psytools](https://www.delosis.com/) questionnaires to collect demographi
 | KIRBY           |                 | [Now-or-later test](https://www.ncbi.nlm.nih.gov/pubmed/10100392) ([PEBL](https://dx.doi.org/10.1016%2Fj.jneumeth.2013.10.024)) |
 | TMT             |                 | Trail Making Test ([PEBL](https://dx.doi.org/10.1016%2Fj.jneumeth.2013.10.024)) |
 | WCST            |                 | Wisconsin Card Sorting Test ([PEBL](https://dx.doi.org/10.1016%2Fj.jneumeth.2013.10.024)) |
-| MID             |                 | [Monetary Incentive Delay](https://doi.org/10.1006/nimg.2000.0593) |
 | SST             |                 | [Stop Signal Task](http://dx.doi.org/10.1037/0033-295X.91.3.295) |
 | BART            |                 | [Balloon Analogue Risk Task](https://www.ncbi.nlm.nih.gov/pubmed/12075692) |
 | ERT             |                 | [Emotion Recognition Task](https://dx.doi.org/10.2466/PMS.104.2.589-598) |
