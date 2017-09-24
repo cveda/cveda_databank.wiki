@@ -10,7 +10,15 @@ The c-VEDA project is an accelerated longitudinal study. Participants are organi
 |      C2     | Adolescents   |     12-17 |
 |      C3     | Adults        |     18-23 |
 
-The databank team will collect, curate, and publish data from the following recruitment and acquisition centres:
+The multiple recruitment and acquisition centres represent the socio-cultural diversity of India:
+* 6 geographical regions
+  * Punjab and adjoining states (CHANDIGARH)
+  * Eastearn Coalfields (KOLKATA)
+  * Northeast India (MANIPUR)
+  * Mumbai (MUMBAI)
+  * Bengaluru & Mysuru (MYSURU, NIMHANS, SJRI)
+  * Chittoor (RISHIVALLEY)
+* urban and rural areas
 
 | ID | CENTRE      | Site                                                                            | Location                                                                         | MRI                                                                                                          |
 |---:|-------------|---------------------------------------------------------------------------------|----------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
