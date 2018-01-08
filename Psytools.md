@@ -84,7 +84,7 @@ The goal is to further de-identify Psytools questionnaires using further pseudon
     * in field `Trial result` of questions `ACEIQ_C3`, `PDS_07a`, `PHIR_01` and `PHIR_02`.
  4. In the future we may remove or sanitize other questions, if they contain other sensitive information such as names.
 
-## Psytools processing
+## Processing
 
 Store identifiers for the Delosis server in the [**`~/.netrc`**](https://www.gnu.org/software/inetutils/manual/html_node/The-_002enetrc-file.html) file of the service account on the c-VEDA server.
 
