@@ -51,24 +51,6 @@ Tasks may differ in each age band:
 
 Details can be found in the _Recruitment and Assessment Administration Manual_ of the c-VEDA project.  Here we merely describe how questionnaires are downloaded from the [Delosis server](https://psytools.delosis.com/sma/) as CSV files, then anonymized and further pseudonymized.
 
-## Download questionnaires
-
-Store identifiers for the Delosis server in the [**`~/.netrc`**](https://www.gnu.org/software/inetutils/manual/html_node/The-_002enetrc-file.html) file of the service account on the c-VEDA server.
-
-Install Ubuntu package [*moreutils*](https://joeyh.name/code/moreutils/) which provides command *`ts`* and create a specific directory for log files:
-```shell
-sudo apt-get install moreutils
-sudo mkdir /var/log/databank
-sudo chown databank:databank /var/log/databank
-```
-
-Finally set a crontab on the c-VEDA server to schedule daily downloads from the Delosis server, at 6 AM IST, using Python script [`cveda_databank/psytools/cveda_psytools_download.py`](https://github.com/cveda/cveda_databank/blob/master/psytools/cveda_psytools_download.py) and wrapper shell script [`cveda_databank/psytools/cveda_psytools_all.sh`](https://github.com/cveda/cveda_databank/blob/master/psytools/cveda_psytools_all.sh):
-```shell
-sudo crontab -u databank - <<EOF
-0 6 * * * /cveda/databank/framework/cveda_databank/psytools/cveda_psytools_all.sh
-EOF
-```
-
 ## Date of birth
 
 We rely on the date of birth (DOB) to further anonymize questionnaires, by changing the date of all events related to a subject (be it a child or a parent) into an age in days at the event. For that we subtract the date of the event to the date of birth. Here is an example of typical Python code:
@@ -101,6 +83,29 @@ The goal is to further de-identify Psytools questionnaires using further pseudon
     * in time stamps `Completed Timestamp` and `Processed Timestamp` for all questions,
     * in field `Trial result` of questions `ACEIQ_C3`, `PDS_07a`, `PHIR_01` and `PHIR_02`.
  4. In the future we may remove or sanitize other questions, if they contain other sensitive information such as names.
+
+## Process questionnaires
+
+Store identifiers for the Delosis server in the [**`~/.netrc`**](https://www.gnu.org/software/inetutils/manual/html_node/The-_002enetrc-file.html) file of the service account on the c-VEDA server.
+
+Install Ubuntu package [*moreutils*](https://joeyh.name/code/moreutils/) which provides command *`ts`* and create a specific directory for log files:
+```shell
+sudo apt-get install moreutils
+sudo mkdir /var/log/databank
+sudo chown databank:databank /var/log/databank
+```
+
+Finally set a crontab on the c-VEDA server to schedule daily processing:
+```shell
+sudo crontab -u databank - <<EOF
+10 4 * * * /cveda/databank/framework/cveda_databank/psytools/cveda_psytools_download.py 2>&1 | ts '\%Y-\%m-\%d \%H:\%M:\%S \%Z' >> /var/log/databank/cveda_psytools_download.log
+15 4 * * * /cveda/databank/framework/cveda_databank/psytools/cveda_psytools_deidentify.py 2>&1 | ts '\%Y-\%m-\%d \%H:\%M:\%S \%Z' >> /var/log/databank/cveda_psytools_deidentify.log
+20 4 * * * /cveda/databank/framework/cveda_r/R/cveda_psytools_derive.R 2>&1 | ts '\%Y-\%m-\%d \%H:\%M:\%S \%Z' >> /var/log/databank/cveda_psytools_derive.log
+EOF
+```
+* The Python script [`cveda_databank/psytools/cveda_psytools_download.py`](https://github.com/cveda/cveda_databank/blob/master/psytools/cveda_psytools_download.py) exports Psytools data from the Delosis server into CSV files.
+* The Python script [`cveda_databank/psytools/cveda_psytools_deidentify.py`](https://github.com/cveda/cveda_databank/blob/master/psytools/cveda_psytools_deidentify.py) further de-identifies Psytools data.
+* The R script [`cveda_r/R/cveda_psytools_derive.R`](https://github.com/cveda/cveda_databank/blob/master/R/cveda_psytools_derive.R) derives Psytools data and converts from long to wide format.
 
 ## Codebook, format and units
 
