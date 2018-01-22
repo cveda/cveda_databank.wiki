@@ -26,7 +26,7 @@ We assigned batches of the above 10-digit codes to c-VEDA centres by prepending 
 | 12 | MANIPUR     |  750 |
 | 13 | KOLKATA     | 1600 |
 | 14 | RISHIVALLEY | 1200 |
-| 15 | MYSURU      | 1500 |
+| 15 | MYSORE      | 1500 |
 | 16 | NIMHANS     | 1500 |
 | 17 | SJRI        | 1950 |
 | 18 | MUMBAI      |  500 |
@@ -37,7 +37,7 @@ sed -n -e '1,1000{s/^/11/p}' psc1-10-digit-3-zero.txt > PSC1_CHANDIGARH_2016-07-
 sed -n -e '1001,1750{s/^/12/p}' psc1-10-digit-3-zero.txt > PSC1_MANIPUR_2016-07-05.txt
 sed -n -e '1751,3350{s/^/13/p}' psc1-10-digit-3-zero.txt > PSC1_KOLKATA_2016-07-05.txt
 sed -n -e '3351,4550{s/^/14/p}' psc1-10-digit-3-zero.txt > PSC1_RISHIVALLEY_2016-07-05.txt
-sed -n -e '4551,6050{s/^/15/p}' psc1-10-digit-3-zero.txt > PSC1_MYSURU_2016-07-05.txt
+sed -n -e '4551,6050{s/^/15/p}' psc1-10-digit-3-zero.txt > PSC1_MYSORE_2016-07-05.txt
 sed -n -e '6051,7550{s/^/16/p}' psc1-10-digit-3-zero.txt > PSC1_NIMHANS_2016-07-05.txt
 sed -n -e '7551,9500{s/^/17/p}' psc1-10-digit-3-zero.txt > PSC1_SJRI_2016-07-05.txt
 sed -n -e '9501,10000{s/^/18/p}' psc1-10-digit-3-zero.txt > PSC1_MUMBAI_2016-07-05.txt
