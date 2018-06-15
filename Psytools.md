@@ -67,7 +67,7 @@ date_of_event = timestamp_of_event.date()
 age_in_days = date_of_event - date_of_birth
 ```
 
-Initially, the authoritative sources for the date of birth used to be Psytools questions `ACEIQ_C2` and `PHIR_01`. Unfortunately there were discrepancies and no way to decide. An additional Excel file is now provided (_`PSC1_DOB_2017-01-21.xlsx`_ as of this writing) that contains results from further investigations.
+Initially, the authoritative sources for the date of birth used to be Psytools questions `ACEIQ_C2` and `PHIR_01`. Unfortunately there were discrepancies and no way to decide. Additional Excel recruitment files are now provided (_`recruitment_file_PGIMER_04-06-2018.xlsx`_ for example) that contains results from further investigations.
 This will probably be the authoritative source for date of birth. Because new discrepancies were in
 turn detected in the Excel file itself, I have written a script
 [mri/cveda_mri_collect.py](https://github.com/cveda/cveda_databank/blob/master/mri/cveda_mri_collect.py)
