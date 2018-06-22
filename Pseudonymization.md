@@ -14,22 +14,24 @@ We first used Python script [`cveda_databank/psc/cveda_generate_psc1.py`](https:
 
 ```shell
 cveda_generate_psc1.py > psc1-10-digit-3-zero.txt
+
+cveda_generate_psc1_2018.py > psc1-10-digit-3-zero_2018.txt
 ```
 
 ### 12-digit code creation and assignment to centres
 
 We assigned batches of the above 10-digit codes to c-VEDA centres by prepending a 2-digit code specific to each centre, as described in the following table, resulting in 12-digit PSC1 codes.
 
-| ID | CENTRE      |# PSC1|
-|---:|-------------|-----:|
-| 11 | PGIMER      | 1000 |
-| 12 | MANIPUR     |  750 |
-| 13 | KOLKATA     | 1600 |
-| 14 | RISHIVALLEY | 1200 |
-| 15 | MYSORE      | 1500 |
-| 16 | NIMHANS     | 1500 |
-| 17 | SJRI        | 1950 |
-| 18 | MUMBAI      |  500 |
+| ID | CENTRE      |# PSC1 2016|# PSC1 2018|
+|---:|-------------|----------:|----------:|
+| 11 | PGIMER      |      1000 |       500 |
+| 12 | MANIPUR     |       750 |       450 |
+| 13 | KOLKATA     |      1600 |           |
+| 14 | RISHIVALLEY |      1200 |           |
+| 15 | MYSORE      |      1500 |       250 |
+| 16 | NIMHANS     |      1500 |       500 |
+| 17 | SJRI        |      1950 |           |
+| 18 | MUMBAI      |       500 |           |
 
 We used Unix shell commands for that:
 ```shell
@@ -41,6 +43,11 @@ sed -n -e '4551,6050{s/^/15/p}' psc1-10-digit-3-zero.txt > PSC1_MYSORE_2016-07-0
 sed -n -e '6051,7550{s/^/16/p}' psc1-10-digit-3-zero.txt > PSC1_NIMHANS_2016-07-05.txt
 sed -n -e '7551,9500{s/^/17/p}' psc1-10-digit-3-zero.txt > PSC1_SJRI_2016-07-05.txt
 sed -n -e '9501,10000{s/^/18/p}' psc1-10-digit-3-zero.txt > PSC1_MUMBAI_2016-07-05.txt
+
+sed -n -e '1,500{s/^/11/p}' psc1-10-digit-3-zero_2018.txt > PSC1_PGIMER_2018-06-22.txt
+sed -n -e '501,900{s/^/12/p}' psc1-10-digit-3-zero_2018.txt > PSC1_MANIPUR_2018-06-22.txt
+sed -n -e '901,1150{s/^/15/p}' psc1-10-digit-3-zero_2018.txt > PSC1_MYSORE_2018-06-22.txt
+sed -n -e '1151,1650{s/^/16/p}' psc1-10-digit-3-zero_2018.txt > PSC1_NIMHANS_2018-06-22.txt
 ```
 ## PSC2 code generation
 
