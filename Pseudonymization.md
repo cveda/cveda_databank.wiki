@@ -22,7 +22,7 @@ We assigned batches of the above 10-digit codes to c-VEDA centres by prepending 
 
 | ID | CENTRE      |# PSC1|
 |---:|-------------|-----:|
-| 11 | CHANDIGARH  | 1000 |
+| 11 | PGIMER      | 1000 |
 | 12 | MANIPUR     |  750 |
 | 13 | KOLKATA     | 1600 |
 | 14 | RISHIVALLEY | 1200 |
