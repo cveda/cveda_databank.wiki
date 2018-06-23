@@ -14,8 +14,6 @@ We first used Python script [`cveda_databank/psc/cveda_generate_psc1.py`](https:
 
 ```shell
 cveda_generate_psc1.py > psc1-10-digit-3-zero.txt
-
-cveda_generate_psc1_2018.py > psc1-10-digit-3-zero_2018.txt
 ```
 
 ### 12-digit code creation and assignment to centres
@@ -25,7 +23,7 @@ We assigned batches of the above 10-digit codes to c-VEDA centres by prepending 
 | ID | CENTRE      |# PSC1 2016|# PSC1 2018|
 |---:|-------------|----------:|----------:|
 | 11 | PGIMER      |      1000 |       500 |
-| 12 | MANIPUR     |       750 |       450 |
+| 12 | IMPHAL      |       750 |       450 |
 | 13 | KOLKATA     |      1600 |           |
 | 14 | RISHIVALLEY |      1200 |           |
 | 15 | MYSORE      |      1500 |       250 |
@@ -36,7 +34,7 @@ We assigned batches of the above 10-digit codes to c-VEDA centres by prepending 
 We used Unix shell commands for that:
 ```shell
 sed -n -e '1,1000{s/^/11/p}' psc1-10-digit-3-zero.txt > PSC1_PGIMER_2016-07-05.txt
-sed -n -e '1001,1750{s/^/12/p}' psc1-10-digit-3-zero.txt > PSC1_MANIPUR_2016-07-05.txt
+sed -n -e '1001,1750{s/^/12/p}' psc1-10-digit-3-zero.txt > PSC1_IMPHAL_2016-07-05.txt
 sed -n -e '1751,3350{s/^/13/p}' psc1-10-digit-3-zero.txt > PSC1_KOLKATA_2016-07-05.txt
 sed -n -e '3351,4550{s/^/14/p}' psc1-10-digit-3-zero.txt > PSC1_RISHIVALLEY_2016-07-05.txt
 sed -n -e '4551,6050{s/^/15/p}' psc1-10-digit-3-zero.txt > PSC1_MYSORE_2016-07-05.txt
@@ -44,10 +42,10 @@ sed -n -e '6051,7550{s/^/16/p}' psc1-10-digit-3-zero.txt > PSC1_NIMHANS_2016-07-
 sed -n -e '7551,9500{s/^/17/p}' psc1-10-digit-3-zero.txt > PSC1_SJRI_2016-07-05.txt
 sed -n -e '9501,10000{s/^/18/p}' psc1-10-digit-3-zero.txt > PSC1_MUMBAI_2016-07-05.txt
 
-sed -n -e '1,500{s/^/11/p}' psc1-10-digit-3-zero_2018.txt > PSC1_PGIMER_2018-06-22.txt
-sed -n -e '501,900{s/^/12/p}' psc1-10-digit-3-zero_2018.txt > PSC1_MANIPUR_2018-06-22.txt
-sed -n -e '901,1150{s/^/15/p}' psc1-10-digit-3-zero_2018.txt > PSC1_MYSORE_2018-06-22.txt
-sed -n -e '1151,1650{s/^/16/p}' psc1-10-digit-3-zero_2018.txt > PSC1_NIMHANS_2018-06-22.txt
+sed -n -e '10001,10500{s/^/11/p}' psc1-10-digit-3-zero.txt > PSC1_PGIMER_2018-06-23.txt
+sed -n -e '10501,10900{s/^/12/p}' psc1-10-digit-3-zero.txt > PSC1_IMPHAL_2018-06-23.txt
+sed -n -e '10901,11150{s/^/15/p}' psc1-10-digit-3-zero.txt > PSC1_MYSORE_2018-06-23.txt
+sed -n -e '11151,11650{s/^/16/p}' psc1-10-digit-3-zero.txt > PSC1_NIMHANS_2018-06-23.txt
 ```
 ## PSC2 code generation
 
