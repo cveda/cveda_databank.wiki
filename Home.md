@@ -14,7 +14,7 @@ The multiple recruitment and acquisition centres represent the socio-cultural di
 * 6 geographical regions
   * Punjab and adjoining states (PGIMER)
   * Eastearn Coalfields (KOLKATA)
-  * Northeast India (MANIPUR)
+  * Northeast India (IMPHAL)
   * Mumbai (MUMBAI)
   * Bengaluru & Mysore (MYSORE, NIMHANS, SJRI)
   * Chittoor (RISHIVALLEY)
@@ -23,7 +23,7 @@ The multiple recruitment and acquisition centres represent the socio-cultural di
 | ID | CENTRE      | Site                                                                            | Location                                                                         | MRI                                                                                                          |
 |---:|-------------|---------------------------------------------------------------------------------|----------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
 | 11 | PGIMER      | [Postgraduate Institute of Medical Education & Research](http://pgimer.edu.in/) | [Chandigarh](https://www.google.co.in/maps/place/Chandigarh), Punjab             | [Siemens Verio](https://www.healthcare.siemens.co.in/magnetic-resonance-imaging/3t-mri-scanner/magnetom-verio) |
-| 12 | MANIPUR     | [Regional Institute of Medical Sciences](http://www.rims.edu.in/)               | [Imphal](https://www.google.co.in/maps/place/Imphal), Manipur                    | —                                                                                                            |
+| 12 | IMPHAL      | [Regional Institute of Medical Sciences](http://www.rims.edu.in/)               | [Imphal](https://www.google.co.in/maps/place/Imphal), Manipur                    | —                                                                                                            |
 | 13 | KOLKATA     | [Regional Occupational Health Centre (Eastern)](http://www.nioh.org/rohc(e).html),<br>[Indian Council of Medical Research](http://icmr.nic.in/)| [Kolkata](https://www.google.co.in/maps/place/Kolkata), West Bengal | [Siemens Trio](https://www.healthcare.siemens.co.in/magnetic-resonance-imaging/for-installed-base-business-only-do-not-publish/magnetom-trio-tim)  |
 | 14 | RISHIVALLEY | [Rishi Valley Rural Health Centre](http://www.rvrhc.blogspot.com/)              | [Rishy Valley](https://www.google.co.in/maps/place/Rishi+Valley), Andhra Pradesh | —                                                                                                            |
 | 15 | MYSORE      | [CSI Holdsworth Memorial Hospital](http://csihmh.com/)                          | [Mysuru](https://www.google.co.in/maps/place/Mysuru), Karnataka                  | [Philips Ingenia](http://www.philips.co.in/healthcare/product/HC781342/ingenia-30t-mr-system) |
