@@ -23,7 +23,7 @@ We assigned batches of the above 10-digit codes to c-VEDA centres by prepending 
 | ID | CENTRE      |# PSC1 2016|# PSC1 2018|
 |---:|-------------|----------:|----------:|
 | 11 | PGIMER      |      1000 |       500 |
-| 12 | IMPHAL      |       750 |       450 |
+| 12 | IMPHAL      |       750 |       400 |
 | 13 | KOLKATA     |      1600 |           |
 | 14 | RISHIVALLEY |      1200 |           |
 | 15 | MYSORE      |      1500 |       250 |
