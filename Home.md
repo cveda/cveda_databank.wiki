@@ -2,7 +2,7 @@ We discuss software infrastructure for databank operations of the c-VEDA project
 
 ## Recruitment and acquisition centres
 
-The c-VEDA project is an accelerated longitudinal study. Participants are organized into 3 age bands which may be administered different instruments:
+The c-VEDA project is an accelerated and planned missing longitudinal study. Participants are organized into 3 age bands which may be administered different instruments:
 
 | Age band ID | Age band name | Age range |
 |:-----------:|---------------|----------:|
@@ -24,7 +24,7 @@ The multiple recruitment and acquisition centres represent the socio-cultural di
 |---:|-------------|---------------------------------------------------------------------------------|----------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
 | 11 | PGIMER      | [Postgraduate Institute of Medical Education & Research](http://pgimer.edu.in/) | [Chandigarh](https://www.google.co.in/maps/place/Chandigarh), Punjab             | [Siemens Verio](https://www.healthcare.siemens.co.in/magnetic-resonance-imaging/3t-mri-scanner/magnetom-verio) |
 | 12 | IMPHAL      | [Regional Institute of Medical Sciences](http://www.rims.edu.in/)               | [Imphal](https://www.google.co.in/maps/place/Imphal), Manipur                    | —                                                                                                            |
-| 13 | KOLKATA     | [Regional Occupational Health Centre (Eastern)](http://www.nioh.org/rohc(e).html),<br>[Indian Council of Medical Research](http://icmr.nic.in/)| [Kolkata](https://www.google.co.in/maps/place/Kolkata), West Bengal | [Siemens Trio](https://www.healthcare.siemens.co.in/magnetic-resonance-imaging/for-installed-base-business-only-do-not-publish/magnetom-trio-tim)  |
+| 13 | KOLKATA     | [Regional Occupational Health Centre (Eastern)](http://www.nioh.org/instt/rohce.html),<br>[Indian Council of Medical Research](http://icmr.nic.in/)| [Kolkata](https://www.google.co.in/maps/place/Kolkata), West Bengal | [Siemens Trio](https://www.healthcare.siemens.co.in/magnetic-resonance-imaging/for-installed-base-business-only-do-not-publish/magnetom-trio-tim)  |
 | 14 | RISHIVALLEY | [Rishi Valley Rural Health Centre](http://www.rvrhc.blogspot.com/)              | [Rishy Valley](https://www.google.co.in/maps/place/Rishi+Valley), Andhra Pradesh | —                                                                                                            |
 | 15 | MYSORE      | [CSI Holdsworth Memorial Hospital](http://csihmh.com/)                          | [Mysuru](https://www.google.co.in/maps/place/Mysuru), Karnataka                  | [Philips Ingenia](http://www.philips.co.in/healthcare/product/HC781342/ingenia-30t-mr-system) |
 | 16 | NIMHANS     | [NIMHANS](http://www.nimhans.ac.in/)                                            | [Bengaluru](https://www.google.co.in/maps/place/Bengaluru), Karnataka            | [Siemens Skyra](https://www.healthcare.siemens.co.in/magnetic-resonance-imaging/3t-mri-scanner/magnetom-skyra) / <br>[Philips Ingenia](https://www.philips.co.uk/healthcare/product/HC781271/ingenia-30t-cx) |
