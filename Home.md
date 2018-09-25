@@ -11,11 +11,10 @@ The c-VEDA project is an accelerated and planned missing longitudinal study. Par
 |      C3     | Adults        |     18-23 |
 
 The multiple recruitment and acquisition centres represent the socio-cultural diversity of India:
-* 6 geographical regions
+* 5 geographical regions
   * Punjab and adjoining states (PGIMER)
   * Eastearn Coalfields (KOLKATA)
   * Northeast India (IMPHAL)
-  * Mumbai (MUMBAI)
   * Bengaluru & Mysore (MYSORE, NIMHANS, SJRI)
   * Chittoor (RISHIVALLEY)
 * urban and rural areas
@@ -29,7 +28,6 @@ The multiple recruitment and acquisition centres represent the socio-cultural di
 | 15 | MYSORE      | [CSI Holdsworth Memorial Hospital](http://csihmh.com/)                          | [Mysuru](https://www.google.co.in/maps/place/Mysuru), Karnataka                  | [Philips Ingenia](http://www.philips.co.in/healthcare/product/HC781342/ingenia-30t-mr-system) |
 | 16 | NIMHANS     | [NIMHANS](http://www.nimhans.ac.in/)                                            | [Bengaluru](https://www.google.co.in/maps/place/Bengaluru), Karnataka            | [Siemens Skyra](https://www.healthcare.siemens.co.in/magnetic-resonance-imaging/3t-mri-scanner/magnetom-skyra) / <br>[Philips Ingenia](https://www.philips.co.uk/healthcare/product/HC781271/ingenia-30t-cx) |
 | 17 | SJRI        | [St. John's Research Institute](http://www.sjri.res.in/)                        | [Bengaluru](https://www.google.co.in/maps/place/Bengaluru), Karnataka            | —                                                                                                            |
-| 18 | MUMBAI      | [Centre for the Study of Social Change](https://www.facebook.com/NGOCSSC/)      | [Mumbai](https://www.google.co.in/maps/place/Mumbai), Maharashtra                | —                                                                                                            |
 
 ## From acquisition centres to databank
 
