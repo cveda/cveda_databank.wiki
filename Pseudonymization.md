@@ -69,9 +69,9 @@ rm psc2-10-digit-2-zero.tmp
 
 ### PSC1–PSC2 conversion table
 
-Since we have 10,000 PSC1 codes, use the first 10,000 of the above 100,000 10-digit PSC2 codes, prepend “00” to obtain 12-digit codes, and shuffle them so that we cannot easily infer the conversion table:
+Since we have 10,000 PSC1 codes, use 10,000 of the 100,000 10-digit PSC2 codes, prepend “00” to obtain 12-digit codes, and shuffle them so that we cannot easily infer the conversion table:
 ```shell
-sed -n -e '1,10000{s/^/00/p}' psc2-10-digit-2-zero.txt | shuf > psc2.tmp
+shuf psc2-10-digit-2-zero.txt | sed -n -e '1,10000{s/^/00/p}' > psc2.tmp
 ```
 
 Also prepare a temporary file with the existing 10,000 PSC1 codes:
