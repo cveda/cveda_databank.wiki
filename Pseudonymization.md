@@ -84,3 +84,7 @@ Finally create the conversion table and delete temporary files:
 paste -d ',' psc1.tmp psc2.tmp | sort > psc2psc_2016-07-12.txt
 rm psc1.tmp psc2.tmp 
 ```
+
+### Valid PSC2 codes
+
+We provide a list of valid final participant identifiers to help end-users detect and investigate possible PSC2 errors.
