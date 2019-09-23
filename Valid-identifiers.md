@@ -1,4 +1,4 @@
-Here is a list of valid _[[PSC2|Pseudonymization]]_ identifiers. Not all of these identifiers have necessarily been used by the c-VEDA project, but all valid identifiers have been chosen from this list.
+This is a list of valid _[[PSC2|Pseudonymization]]_ identifiers. Not all of these identifiers have necessarily been used by the c-VEDA project, but all valid identifiers used by the c-VEDA project have been chosen from this list.
 ```
 000010008909
 000010010105
