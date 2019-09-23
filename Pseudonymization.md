@@ -1,10 +1,10 @@
-In the Imagen and c-VEDA projects, we use first-level pseudonymization _PSC1_ codes, to be used by acquisition centers to pseudonymize datasets before sending them to the databank, and _PSC2_ codes, to further pseudonymize datasets before sending them to research scientists.
+In the Imagen and c-VEDA projects, we use first-level pseudonymization _PSC1_ identifiers, to be used by acquisition centers to pseudonymize datasets before sending them to the databank, and _PSC2_ identifiers, to further pseudonymize datasets before sending them to research scientists.
 
-This section describes the generation of _PSC1_ and _PSC2_ codes for the c-VEDA project.
+This section describes the generation of _PSC1_ and _PSC2_ identifiers for the c-VEDA project.
 
 The intermediate and final files listed in this section are stored under **`/cveda/databank/framework/psc`**.
 
-## PSC1 code generation
+## PSC1 identifiers generation
 
 ### 10-digit code generation
 
@@ -47,7 +47,7 @@ sed -n -e '10501,10900{s/^/12/p}' psc1-10-digit-3-zero.txt > PSC1_IMPHAL_2018-06
 sed -n -e '10901,11150{s/^/15/p}' psc1-10-digit-3-zero.txt > PSC1_MYSORE_2018-06-23.txt
 sed -n -e '11151,11650{s/^/16/p}' psc1-10-digit-3-zero.txt > PSC1_NIMHANS_2018-06-23.txt
 ```
-## PSC2 code generation
+## PSC2 identifiers generation
 
 ### 10-digit code generation
 
@@ -69,7 +69,7 @@ rm psc2-10-digit-2-zero.tmp
 
 ### PSC1–PSC2 conversion table
 
-Since we have 10,000 PSC1 codes, use 10,000 of the 100,000 10-digit PSC2 codes, prepend “00” to obtain 12-digit codes, and shuffle them so that we cannot easily infer the conversion table:
+Since we have 10,000 PSC1 identifiers, use 10,000 of the 100,000 10-digit PSC2 codes, prepend “00” to obtain 12-digit codes, and shuffle them so that we cannot easily infer the conversion table:
 ```shell
 shuf psc2-10-digit-2-zero.txt | sed -n -e '1,10000{s/^/00/p}' > psc2.tmp
 ```
@@ -85,6 +85,6 @@ paste -d ',' psc1.tmp psc2.tmp | sort > psc2psc_2016-07-12.txt
 rm psc1.tmp psc2.tmp 
 ```
 
-### Valid PSC2 codes
+### Valid PSC2 identifiers
 
-We provide a list of valid final participant identifiers to help end-users detect and investigate possible PSC2 errors.
+We provide a list of [[valid identifiers]] to help end-users detect and investigate possible identifier errors.
