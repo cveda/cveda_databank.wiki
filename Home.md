@@ -31,9 +31,12 @@ The multiple recruitment and acquisition centres represent the socio-cultural di
 
 ## From acquisition centres to databank
 
-* Acquisition centres collect clinical and environmental data using [Psytools](https://www.delosis.com/). The databank team download CSV files pseudonymized with _[[PSC1|Pseudonymization]]_ codes directly from the [Delosis server](https://psytools.delosis.com/sma/).
-* Acquisition centres pseudonymize biological samples at the source using _[[PSC1|Pseudonymization]]_ codes. The c-VEDA biobank team collect samples and collate genetic data before sending them to the databank.
-* Acquisition centres anonymize DICOM files before sending them to the databank. Again subjects are identified by their _[[PSC1|Pseudonymization]]_ code only.
+Acquisition centres send pseudonymized data to the database team:
+* Acquisition centres collect clinical and environmental data using [Psytools](https://www.delosis.com/). The databank team download CSV files pseudonymized with _[[PSC1|Pseudonymization]]_ identifiers directly from the [Delosis server](https://psytools.delosis.com/sma/).
+* Acquisition centres pseudonymize biological samples at the source using _[[PSC1|Pseudonymization]]_ identifiers. The c-VEDA biobank team collect samples and collate genetic data before sending them to the databank.
+* Acquisition centres anonymize DICOM files before sending them to the databank. Again subjects are identified by their _[[PSC1|Pseudonymization]]_ identifier only.
+
+The database team, acting as a trusted third party, pseudonymize data a second time, by converting dates to age and _[[PSC1|Pseudonymization]]_ identifiers to _[[PSC2|Pseudonymization]]_. We provide a list of_[[ Valid PSC2 identifiers]]_ to help end-users detect and investigate possible identifier errors.
 
 ## Databank operations
 
