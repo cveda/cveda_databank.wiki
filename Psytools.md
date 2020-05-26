@@ -88,24 +88,22 @@ The goal is to further de-identify Psytools questionnaires using further pseudon
 
 Store identifiers for the Delosis server in the [**`~/.netrc`**](https://www.gnu.org/software/inetutils/manual/html_node/The-_002enetrc-file.html) file of the service account on the c-VEDA server.
 
-Install Ubuntu package [*moreutils*](https://joeyh.name/code/moreutils/) which provides command *`ts`* and create a specific directory for log files:
+Install Ubuntu package [`moreutils`](https://joeyh.name/code/moreutils/) which provides command `ts` and create a specific directory for log files:
 ```shell
 sudo apt-get install moreutils
 sudo mkdir /var/log/databank
 sudo chown cveda:cveda /var/log/databank
 ```
 
-Finally set a crontab on the c-VEDA server to schedule daily processing:
+Finally set a crontab on the c-VEDA server to run script [`/cveda/databank/framework/git/cveda_misc/crontab/cveda_psytools.sh`](https://github.com/cveda/cveda_misc/blob/master/crontab/cveda_psytools.sh):
 ```shell
 sudo crontab -u cveda - <<EOF
-10 4 * * * /cveda/databank/framework/git/cveda_databank/psytools/cveda_psytools_download.py 2>&1 | ts '\%Y-\%m-\%d \%H:\%M:\%S \%Z' >> /var/log/databank/cveda_psytools_download.log
-15 4 * * * /cveda/databank/framework/git/cveda_databank/psytools/cveda_psytools_deidentify.py 2>&1 | ts '\%Y-\%m-\%d \%H:\%M:\%S \%Z' >> /var/log/databank/cveda_psytools_deidentify.log
-20 4 * * * /cveda/databank/framework/git/cveda_r/R/cveda_psytools_derive.R 2>&1 | ts '\%Y-\%m-\%d \%H:\%M:\%S \%Z' >> /var/log/databank/cveda_psytools_derive.log
+10 4 * * * /cveda/databank/framework/git/cveda_misc/crontab/cveda_psytools.sh
 EOF
 ```
 * The Python script [`cveda_databank/psytools/cveda_psytools_download.py`](https://github.com/cveda/cveda_databank/blob/master/psytools/cveda_psytools_download.py) exports Psytools data from the Delosis server into CSV files.
-* The Python script [`cveda_databank/psytools/cveda_psytools_deidentify.py`](https://github.com/cveda/cveda_databank/blob/master/psytools/cveda_psytools_deidentify.py) further de-identifies Psytools data.
 * The R script [`cveda_r/R/cveda_psytools_derive.R`](https://github.com/cveda/cveda_databank/blob/master/R/cveda_psytools_derive.R) derives Psytools data and converts from long to wide format.
+* The Python script [`cveda_databank/psytools/cveda_psytools_deidentify.py`](https://github.com/cveda/cveda_databank/blob/master/psytools/cveda_psytools_deidentify.py) further de-identifies Psytools data.
 
 ## Codebook, format and units
 
