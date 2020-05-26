@@ -98,9 +98,9 @@ sudo chown cveda:cveda /var/log/databank
 Finally set a crontab on the c-VEDA server to schedule daily processing:
 ```shell
 sudo crontab -u cveda - <<EOF
-10 4 * * * /cveda/databank/framework/cveda_databank/psytools/cveda_psytools_download.py 2>&1 | ts '\%Y-\%m-\%d \%H:\%M:\%S \%Z' >> /var/log/databank/cveda_psytools_download.log
-15 4 * * * /cveda/databank/framework/cveda_databank/psytools/cveda_psytools_deidentify.py 2>&1 | ts '\%Y-\%m-\%d \%H:\%M:\%S \%Z' >> /var/log/databank/cveda_psytools_deidentify.log
-20 4 * * * /cveda/databank/framework/cveda_r/R/cveda_psytools_derive.R 2>&1 | ts '\%Y-\%m-\%d \%H:\%M:\%S \%Z' >> /var/log/databank/cveda_psytools_derive.log
+10 4 * * * /cveda/databank/framework/git/cveda_databank/psytools/cveda_psytools_download.py 2>&1 | ts '\%Y-\%m-\%d \%H:\%M:\%S \%Z' >> /var/log/databank/cveda_psytools_download.log
+15 4 * * * /cveda/databank/framework/git/cveda_databank/psytools/cveda_psytools_deidentify.py 2>&1 | ts '\%Y-\%m-\%d \%H:\%M:\%S \%Z' >> /var/log/databank/cveda_psytools_deidentify.log
+20 4 * * * /cveda/databank/framework/git/cveda_r/R/cveda_psytools_derive.R 2>&1 | ts '\%Y-\%m-\%d \%H:\%M:\%S \%Z' >> /var/log/databank/cveda_psytools_derive.log
 EOF
 ```
 * The Python script [`cveda_databank/psytools/cveda_psytools_download.py`](https://github.com/cveda/cveda_databank/blob/master/psytools/cveda_psytools_download.py) exports Psytools data from the Delosis server into CSV files.
