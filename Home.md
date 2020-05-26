@@ -42,10 +42,12 @@ The database team, acting as a trusted third party, pseudonymize data a second t
 
 System software has been installed on the c-VEDA server as described in file **`/cveda/databank/framework/INSTALL.txt`**.
 
-Application software has been deployed on the c-VEDA server under **`/cveda/databank/framework/cveda_databank`**:
+Application software has been deployed on the c-VEDA server under **`/cveda/databank/framework/git`**:
 ```shell
-cd /cveda/databank/framework
+cd /cveda/databank/framework/git
 git clone https://github.com/cveda/cveda_databank.git
+git clone https://github.com/cveda/cveda_misc.git
+git clone https://github.com/cveda/cveda_r.git
 ```
 Databank operations, based on the above application software, are described in specific pages:
 * [[Pseudonymization]]: generate _PSC1_ and _PSC2_ codes.
