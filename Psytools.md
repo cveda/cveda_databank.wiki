@@ -26,7 +26,7 @@ We use [Psytools](https://www.delosis.com/) questionnaires to collect demographi
 | ANTHROPOMETRY   |                 | Anthropometry |
 | PHIR            |                 | Pregnancy History Interview - Revised |
 | IFVCS           |                 | [Indian Family Violence and Control Scale](https://doi.org/10.1371/journal.pone.0148120) |
-| CBQ_PARENT      |                 | Childhood Behaviour Questionnaire |
+| CBQ_PARENT      |                 | Children's Behavior Questionnaire |
 | APQ_PARENT      | APQ             | [Alabama Parenting Questionnaire](http://fs.uno.edu/pfrick/APQ.html)  - Parent form |
 | SDQ_PARENT      | SDQ             | [Strengths and Difficulties Questionnaire](https://doi.org/10.1111/j.1469-7610.1997.tb01545.x) - Parent version |
 | SDQ_CHILD       | SDQ             | [Strengths and Difficulties Questionnaire](https://www.ncbi.nlm.nih.gov/pubmed/9826298) - Child version |
