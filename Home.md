@@ -15,7 +15,7 @@ The multiple recruitment and acquisition centres represent the socio-cultural di
   * Punjab and adjoining states (PGIMER)
   * Eastearn Coalfields (KOLKATA)
   * Northeast India (IMPHAL)
-  * Bengaluru & Mysore (MYSORE, NIMHANS, SJRI)
+  * Bengaluru & Mysuru (MYSORE, NIMHANS, SJRI)
   * Chittoor (RISHIVALLEY)
 * urban and rural areas
 
