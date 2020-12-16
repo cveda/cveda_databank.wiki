@@ -18,7 +18,7 @@ We use [Psytools](https://www.delosis.com/) questionnaires to collect demographi
 | CORSI           |                 | [Corsi block tapping test](http://digitool.library.mcgill.ca/R/?func=dbin-jump-full&object_id=93903) ([PEBL](https://doi.org/10.1016%2Fj.jneumeth.2013.10.024)) |
 | KIRBY           |                 | [Now-or-later test](https://www.ncbi.nlm.nih.gov/pubmed/10100392) ([PEBL](https://doi.org/10.1016%2Fj.jneumeth.2013.10.024)) |
 | TMT             |                 | Trail Making Test ([PEBL](https://doi.org/10.1016%2Fj.jneumeth.2013.10.024)) |
-| WCST            |                 | Wisconsin Card Sorting Test ([PEBL](https://doi.org/10.1016%2Fj.jneumeth.2013.10.024)) |
+| WCST            |                 | [Wisconsin Card Sorting Test](https://doi.org/10.1037/h0059831) ([PEBL](https://doi.org/10.1016%2Fj.jneumeth.2013.10.024)) |
 | SST             |                 | [Stop Signal Task](http://doi.org/10.1037/0033-295X.91.3.295) |
 | BART            |                 | [Balloon Analogue Risk Task](https://www.ncbi.nlm.nih.gov/pubmed/12075692) |
 | ERT             |                 | [Emotion Recognition Task](https://doi.org/10.2466/PMS.104.2.589-598) |
