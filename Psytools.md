@@ -38,7 +38,7 @@ We use [Psytools](https://www.delosis.com/) questionnaires to collect demographi
 | EATQr           |                 | [Early Adolescent Temperament Questionnaire](https://doi.org/10.1177/0272431692012002002) - [Revised](https://research.bowdoin.edu/rothbart-temperament-questionnaires/instrument-descriptions/the-early-adolescent-temperament-questionnaire/) |
 | PBI             |                 | [Parental Bonding Instrument](https://doi.org/10.1111/j.2044-8341.1979.tb02487.x) |
 | ATQ             |                 | [Adult Temperament Questionnaire](https://doi.org/10.1016/j.jrp.2006.11.002) |
-| BIG5            |                 | Big Five Personality Test |
+| BIG5            |                 | [Big-Five Personality Test](https://psycnet.apa.org/doi/10.1037/1040-3590.4.1.26) |
 | MINI5           | MINI            | [Mini International Neuropsychiatric Interview](https://www.ncbi.nlm.nih.gov/pubmed/9881538) - version 5 |
 
 Tasks may differ in each age band:
